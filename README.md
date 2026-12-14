@@ -1,4 +1,13 @@
-# AI API budget workbook â€” usable spreadsheet template
+# AI API Budget Workbook — ميزانية استخدام الذكاء الاصطناعي
+
+**Free to use — start with [`ai-api-budget.csv`](ai-api-budget.csv) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/ai-api-budget-workbook-usable-spreadshee-10/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/ai-api-budget-workbook-usable-spreadshee-10/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 This is the actual text edition of the workbook: paste the three tab-separated blocks below into three spreadsheet sheets to obtain a working calculator. No download, account connection, API key or live price feed is required. After setup, save as XLSX if desired. This delivery kit intentionally contains only the four requested files, so no binary workbook is included.
 

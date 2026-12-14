@@ -1,0 +1,18 @@
+AI API budget - edit the yellow inputs (rows 3-9) - prices per 1M tokens are examples only - enter your provider rates,Option A,Option B,Option C
+Input price per 1M tokens,3,1,5
+Cached input price per 1M tokens,0.3,0.1,0.5
+Output price per 1M tokens,15,5,25
+Daily input tokens,500000,500000,500000
+Share of input billed as cached (0-1),0.5,0.5,0.5
+Daily output tokens,100000,100000,100000
+Billing days per month,30,30,30
+Fixed monthly fee,0,0,0
+Monthly input cost,"=((B5*(1-B6)*B2)+(B5*B6*B3))/1000000*B8","=((C5*(1-C6)*C2)+(C5*C6*C3))/1000000*C8","=((D5*(1-D6)*D2)+(D5*D6*D3))/1000000*D8"
+Monthly output cost,=B7*B4/1000000*B8,=C7*C4/1000000*C8,=D7*D4/1000000*D8
+Monthly total,=B10+B11+B9,=C10+C11+C9,=D10+D11+D9
+Subscription to compare (monthly),20,20,20
+API minus subscription (negative = API cheaper),=B12-B13,=C12-C13,=D12-D13
+Low usage total (50%),=B12*0.5,=C12*0.5,=D12*0.5
+High usage total (200%),=B12*2,=C12*2,=D12*2
+Notes: example prices are illustrative not verified provider rates. Check cached-input billing with your gateway. Taxes and currency conversion not included.,,,
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ - Telegram: https://t.me/maktabak_alzaki,,,
